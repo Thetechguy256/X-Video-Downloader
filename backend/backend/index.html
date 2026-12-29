@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KwizeraTech X Video Downloader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>KwizeraTech</h1>
+      <span class="tag">X VIDEO DOWNLOADER</span>
+    </header>
+
+    <section class="hero">
+      <h2>Save your favourite X videos.</h2>
+      <p>Paste a public X or Twitter video link below to get started.</p>
+    </section>
+
+    <section class="download-card">
+      <label for="videoUrl">Paste X video URL</label>
+      <input id="videoUrl" type="url"
+        placeholder="https://x.com/username/status/..." required>
+      <button id="downloadBtn">Get Video</button>
+      <p id="message" role="status">Only download videos you own or have permission to save.</p>
+      <div id="result"></div>
+    </section>
+
+    <footer>
+      <p>Made with care by KwizeraTech</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

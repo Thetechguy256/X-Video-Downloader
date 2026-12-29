@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>KwizeraTech X Video Downloader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">K</span><span>KWIZERATECH</span></a>
+    <span class="tag">FREE TOOL</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">KWIZERATECH TOOLS</p>
+      <h1>Download X<br><span>Videos</span></h1>
+      <p class="intro">Save publicly available X videos you have permission to download. Paste a post link to get started.</p>
+    </section>
+
+    <section class="download-card">
+      <div class="card-top">
+        <span class="x-mark">𝕏</span>
+        <div><h2>Paste your X link</h2><p>Use the link to a public post containing a video.</p></div>
+      </div>
+      <form id="download-form">
+        <label for="post-url">X post URL</label>
+        <div class="url-row">
+          <input id="post-url" type="url" placeholder="https://x.com/username/status/..." required>
+          <button type="submit" id="get-btn">Get video</button>
+        </div>
+        <p class="hint">Example: x.com/username/status/123456789</p>
+      </form>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div id="result" class="result" hidden>
+        <div class="result-head"><span class="check">✓</span><strong>Video ready</strong></div>
+        <p id="result-text">Your video is ready to download.</p>
+        <a id="download-link" class="download-btn" href="#" download>Download video</a>
+      </div>
+    </section>
+
+    <section class="steps">
+      <h2>How it works</h2>
+      <div class="step-grid">
+        <article class="step yellow"><b>01</b><h3>Copy link</h3><p>Copy the link of a public X post with a video.</p></article>
+        <article class="step pink"><b>02</b><h3>Get video</h3><p>Paste the link above and let the tool prepare the file.</p></article>
+        <article class="step blue"><b>03</b><h3>Save it</h3><p>Tap download to save the video to your device.</p></article>
+      </div>
+    </section>
+
+    <aside class="notice"><strong>Please respect creators.</strong> Only download content you own or have permission to save. This tool does not access private or protected posts.</aside>
+  </main>
+  <footer>© <span id="year"></span> KwizeraTech · Built for responsible use</footer>
+  <script src="app.js"></script>
+</body>
+</html>

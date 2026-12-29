@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: kwizeratech-x-video-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGIN
+        value: https://YOUR-VERCEL-DOMAIN.vercel.app
